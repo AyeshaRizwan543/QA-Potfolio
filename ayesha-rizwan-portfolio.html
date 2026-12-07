@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ayesha Rizwan | SQA Engineer</title>
+<meta name="description" content="Ayesha Rizwan, SQA Engineer in Lahore. Manual testing of web, mobile and AI-integrated applications.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f8;--surface:#fff;--ink:#0f1b2d;--muted:#4b5a6e;--line:#d5dce5;--accent:#0b6e66;--accent-ink:#fff;--pass:#137a3f;--warn:#a15c00;
+--head:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Source Serif 4",Georgia,serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1520;--surface:#152131;--ink:#e8eef6;--muted:#a3b2c5;--line:#2a3a50;--accent:#4fd1c2;--accent-ink:#06201d;--pass:#5ad88b;--warn:#f0b35a;color-scheme:dark}}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{display:flex;gap:20px;flex-wrap:wrap;padding:18px 0;font-family:var(--head);font-weight:500;font-size:16px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--accent);text-decoration:underline}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:44px;align-items:center;padding:36px 0 72px}
+h1{font-size:clamp(40px,7vw,68px);font-weight:800;letter-spacing:-.02em}
+.role{font-family:var(--head);font-size:20px;color:var(--accent);margin:14px 0 18px;font-weight:700}
+.lede{color:var(--muted);max-width:52ch;margin:0 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font-family:var(--head);font-weight:700;font-size:16px;padding:12px 20px;border-radius:8px;text-decoration:none;border:2px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}.btn.alt{color:var(--accent)}
+.ticket{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--warn);border-radius:6px;padding:20px 22px;font-size:15px;line-height:1.5}
+.ticket h2{font-size:17px;margin-bottom:4px}
+.ticket .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+.ticket dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 14px}
+.ticket dt{font-family:var(--head);font-weight:700;color:var(--muted)}
+.ticket dd{margin:0}
+.tag{display:inline-block;font-family:var(--head);font-weight:700;font-size:13px;padding:1px 10px;border-radius:99px;border:1px solid var(--warn);color:var(--warn)}
+section{padding:60px 0;border-top:1px solid var(--line)}
+section>.wrap>h2{font-size:clamp(28px,4.5vw,38px);margin-bottom:28px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:22px}
+.card h3{font-size:19px;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:16.5px}
+.result{display:inline-block;font-family:var(--head);font-weight:700;color:var(--pass);font-size:14px;margin-bottom:10px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:10px 32px;padding:0 0 34px}
+.job .when{font-family:var(--head);color:var(--muted);font-size:15px}
+.job h3{font-size:22px}.job .co{color:var(--accent);font-family:var(--head);font-weight:700;margin:2px 0 10px}
+ul{padding-left:20px;margin:0}li{margin-bottom:8px}
+.proj{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.skills{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding:0;list-style:none}
+.chips li{margin:0;font-family:var(--head);font-size:14.5px;font-weight:500;padding:5px 13px;border:1px solid var(--line);border-radius:99px;background:var(--bg)}
+.skills h3{font-size:18px;margin-bottom:12px}
+.contact{font-size:20px}
+.contact a{font-family:var(--head);font-weight:700;word-break:break-word}
+footer{padding:30px 0 40px;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+.stats{list-style:none;margin:0 0 56px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);border-radius:6px;background:var(--surface)}
+.stats li{margin:0;padding:16px 18px;font-size:15px;color:var(--muted);border-left:1px solid var(--line);line-height:1.35}
+.stats li:first-child{border-left:0}
+.stats b{display:block;font-family:var(--head);font-size:24px;color:var(--ink)}
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:18px}
+.lvl{border-top:4px solid var(--accent);background:var(--surface);border-radius:0 0 6px 6px;border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:18px 20px}
+.lvl.w{border-top-color:var(--warn)}.lvl.g{border-top-color:var(--muted)}
+.lvl h3{font-size:18px}.lvl .k{font-family:var(--head);font-size:14px;color:var(--muted);margin:2px 0 10px}
+.lvl ul{padding-left:18px;font-size:16px}.lvl li{margin-bottom:5px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{font-family:var(--head);font-weight:700;font-size:15px;padding:9px 16px;border-radius:8px;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--accent);color:var(--accent-ink)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:20px 22px;font-size:16px}
+.panel[hidden]{display:none}
+.note{color:var(--muted);font-size:15px;margin:0 0 14px}
+.code{overflow-x:auto;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:14px;margin:12px 0 0;font:13.5px/1.55 ui-monospace,Menlo,Consolas,monospace;color:var(--ink);white-space:pre}
+.tbl{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px;line-height:1.45}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--head);color:var(--muted)}
+.pos{color:var(--pass);font-weight:700}.neg{color:var(--warn);font-weight:700}
+.panel dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}
+.panel dt{font-family:var(--head);font-weight:700;color:var(--muted)}.panel dd{margin:0}
+@media (max-width:820px){.stats{grid-template-columns:1fr 1fr}.stats li:nth-child(3){border-left:0}.stats li:nth-child(n+3){border-top:1px solid var(--line)}.levels{grid-template-columns:1fr}}
+@media (max-width:820px){.hero{grid-template-columns:1fr}.grid3,.proj,.skills{grid-template-columns:1fr}.job{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#api">API</a><a href="#daily">Daily QA</a><a href="#testing">Testing</a><a href="#sample">Sample work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header class="hero">
+<div>
+<h1>Ayesha Rizwan</h1>
+<p class="role">SQA Engineer in Lahore, Pakistan</p>
+<p class="lede">I test web and mobile apps, including AI-powered products where the output itself has to be judged for accuracy. I find the defects that slip past happy-path testing, then report them so developers can fix them on the first read.</p>
+<div class="btns"><a class="btn main" href="#contact">Get in touch</a><a class="btn alt" href="https://linkedin.com/in/ayesha-rizwan-362a0522b">LinkedIn</a></div>
+</div>
+<aside class="ticket" aria-label="Example of my bug report format">
+<h2>How I write a bug report</h2>
+<p class="sub">Illustrative format, not a real ticket</p>
+<dl>
+<dt>Title</dt><dd>Short, specific, says what broke and where</dd>
+<dt>Steps</dt><dd>Numbered, reproducible, with test data</dd>
+<dt>Expected</dt><dd>What the requirement says should happen</dd>
+<dt>Actual</dt><dd>What happened, with screenshot or recording</dd>
+<dt>Env</dt><dd>Dev, staging or production, plus device and browser</dd>
+<dt>Priority</dt><dd><span class="tag">Labeled for triage</span></dd>
+</dl>
+</aside>
+</header>
+<ul class="stats" aria-label="Key facts">
+<li><b>3+ years</b>in manual QA</li>
+<li><b>80+</b>defects logged in JIRA</li>
+<li><b>~20%</b>faster regression cycles</li>
+<li><b>3 AI products</b>tested end to end</li>
+</ul>
+</div>
+
+<section id="impact"><div class="wrap">
+<h2>Impact</h2>
+<div class="grid3">
+<div class="card"><span class="result">Pass: defects found</span><h3>80+ defects logged</h3><p>30+ UX and functional defects in an AI storytelling app, and 50+ in a food delivery platform, all tracked in JIRA.</p></div>
+<div class="card"><span class="result">Pass: faster regression</span><h3>About 20% shorter cycles</h3><p>Removed redundant scenarios from regression suites without lowering defect detection.</p></div>
+<div class="card"><span class="result">Pass: clearer tracking</span><h3>Fewer environment issues</h3><p>Introduced environment-specific bug tracking across development, staging and production.</p></div>
+</div>
+<p style="margin-top:22px;color:var(--muted)">I also standardized bug reports (steps, screenshots, priority labels), which cut developer back-and-forth and shortened resolution time.</p>
+</div></section>
+
+<section id="experience"><div class="wrap">
+<h2>Experience</h2>
+<div class="job">
+<div class="when">Nov 2024 to present<br>Lahore, Pakistan</div>
+<div><h3>SQA Engineer</h3><p class="co">Phaedra Solutions</p>
+<ul>
+<li>Designed and ran manual test cases for web and mobile apps, covering functional, regression, smoke and integration testing.</li>
+<li>Tested Qissa Sunao, an AI Urdu storytelling app: narration quality, document upload and voice selection. Logged 30+ defects.</li>
+<li>Tested an AI movie recommendation system for relevance, UI accuracy and end-to-end flows.</li>
+<li>Validated request and response accuracy with Postman across staging and production.</li>
+<li>Worked in Agile ceremonies and kept test plans, bug reports and execution summaries up to date.</li>
+</ul></div>
+</div>
+<div class="job">
+<div class="when">Jan 2023 to Sep 2024<br>Remote</div>
+<div><h3>SQA Engineer</h3><p class="co">BesTel Communications (Pvt) Ltd</p>
+<ul>
+<li>Ran functional and regression tests across multiple web and mobile projects before each release.</li>
+<li>Tested Fomino, a food delivery platform: order placement, payments and group ordering. Logged 50+ defects.</li>
+<li>Ran cross-platform regression for the On Track event management system, managing cases in TestRail.</li>
+<li>Built an environment-specific bug tracking process in JIRA.</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+<div class="proj">
+<div class="card"><h3>Job Analysis System (AI)</h3><p>Validated CV parsing accuracy and job-matching quality against acceptance criteria. Reported formatting and keyword extraction defects that improved matching.</p></div>
+<div class="card"><h3>Movie Recommendation System (AI)</h3><p>Checked recommendation relevance, UI accuracy and user flows across different preference inputs. Reported output and navigation defects.</p></div>
+<div class="card"><h3>Event Management System</h3><p>Functional and system testing of incident management, task tracking and reporting modules across three environments.</p></div>
+<div class="card"><h3>Portfolio Website</h3><p>Cross-browser and cross-device UI/UX testing of responsiveness, navigation and content accuracy.</p></div>
+</div>
+</div></section>
+
+<section id="testing"><div class="wrap">
+<h2>Manual and automation testing</h2>
+<div class="proj">
+<div class="card"><h3>Manual testing</h3><p>My daily work. I design and run test cases for web and mobile apps, then report what I find so it can be fixed quickly.</p>
+<ul>
+<li>Functional, regression, smoke, sanity and UAT cycles</li>
+<li>Exploratory sessions on AI-generated output and unusual inputs</li>
+<li>Test plans, test case design and execution summaries</li>
+<li>JIRA bug reports with reproducible steps and priority</li>
+<li>Cross-browser and cross-device checks for layout and behavior</li>
+</ul></div>
+<div class="card"><h3>Automation with Playwright</h3><p>I write Playwright tests for repeatable checks. A generic example:</p>
+<pre class="code"><code>import { test, expect } from '@playwright/test';
+
+test('user can log in with valid credentials', async ({ page }) => {
+  await page.goto('https://example.com/login');
+  await page.getByLabel('Email').fill('user@example.com');
+  await page.getByLabel('Password').fill('dummy-password');
+  await page.getByRole('button', { name: 'Log in' }).click();
+  await expect(page.getByText('Welcome')).toBeVisible();
+});</code></pre></div>
+</div>
+</div></section>
+
+<section id="daily"><div class="wrap">
+<h2>Test plans, reports and daily QA work</h2>
+<div class="proj">
+<div class="card"><h3>Test plans and reports</h3>
+<ul>
+<li>Test plans: scope, features in and out, risks, environments, entry and exit criteria</li>
+<li>Test case design and execution in TestRail and JIRA</li>
+<li>Execution summaries: pass, fail and blocked counts, open defects by severity</li>
+<li>Test reports for each release, shared with developers and the team lead</li>
+<li>Requirement analysis and clarifying questions before testing starts</li>
+</ul></div>
+<div class="card"><h3>Day to day</h3>
+<ul>
+<li>Smoke checks on each new build before deeper testing</li>
+<li>Retesting fixed defects and checking for regressions</li>
+<li>Daily stand-ups, sprint planning and retrospectives in Agile teams</li>
+<li>Tracking defects across development, staging and production</li>
+<li>Trimming regression suites to keep release cycles short</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="api"><div class="wrap">
+<h2>API testing</h2>
+<div class="proj">
+<div class="card"><h3>Swagger (OpenAPI)</h3><p>I use Swagger UI to read endpoint specs and run requests directly against the API.</p>
+<ul>
+<li>Check each endpoint's method, parameters, request body and response schema against the spec</li>
+<li>Verify status codes for valid, invalid and unauthorized requests</li>
+<li>Test required fields, data types and boundary values</li>
+<li>Flag mismatches between the spec and the actual response</li>
+</ul></div>
+<div class="card"><h3>Postman</h3><p>I use Postman to validate request and response accuracy and backend integration.</p>
+<ul>
+<li>Check data flow across staging and production</li>
+<li>Validate response bodies, headers and error messages</li>
+<li>Organize requests into collections for repeat runs</li>
+</ul></div>
+</div>
+</div></section>
+
+<section id="sample"><div class="wrap">
+<h2>Sample work</h2>
+<p class="note">Illustrative examples of how I write test artifacts, based on the kinds of apps I have tested. They are not from a real project.</p>
+<div class="tabs" role="tablist" aria-label="Sample work">
+<button role="tab" id="t1" aria-selected="true" aria-controls="p1">Test cases</button>
+<button role="tab" id="t2" aria-selected="false" aria-controls="p2">Bug report</button>
+<button role="tab" id="t3" aria-selected="false" aria-controls="p3">AI output check</button>
+</div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1"><div class="tbl"><table>
+<tr><th>ID</th><th>Scenario: document upload</th><th>Type</th><th>Expected result</th></tr>
+<tr><td>TC-01</td><td>Upload a valid PDF under the size limit</td><td class="pos">Positive</td><td>File accepted, text extracted, story generated</td></tr>
+<tr><td>TC-02</td><td>Upload an unsupported file type</td><td class="neg">Negative</td><td>Clear error message, no crash, upload retried</td></tr>
+<tr><td>TC-03</td><td>Upload a file exactly at the size limit</td><td>Boundary</td><td>Accepted, or a clear message if over the limit</td></tr>
+<tr><td>TC-04</td><td>Lose network during upload</td><td>Edge</td><td>Retry option shown, no partial data saved</td></tr>
+<tr><td>TC-05</td><td>Upload a scanned PDF with no text layer</td><td>Edge</td><td>User told the text could not be read</td></tr>
+</table></div></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><dl>
+<dt>Title</dt><dd>Selected voice resets to default after returning from the preview screen</dd>
+<dt>Env</dt><dd>Staging, Android and Chrome, build and date noted</dd>
+<dt>Steps</dt><dd>1. Open a story. 2. Select a non-default voice. 3. Tap Preview. 4. Go back.</dd>
+<dt>Expected</dt><dd>The chosen voice stays selected.</dd>
+<dt>Actual</dt><dd>The default voice is selected again. Recording attached.</dd>
+<dt>Severity</dt><dd>Medium. Priority: High, because it affects a core flow.</dd>
+</dl></div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><p class="note">What I check when the product's output is generated by AI:</p>
+<ul>
+<li><b>Relevance:</b> do recommendations or matches fit the preferences or CV that went in?</li>
+<li><b>Consistency:</b> do similar inputs give similar quality of output?</li>
+<li><b>Formatting:</b> is the output readable, with no broken characters, especially in Urdu text?</li>
+<li><b>Extraction accuracy:</b> are keywords and fields parsed correctly from documents?</li>
+<li><b>Edge inputs:</b> empty, very long, mixed-language or unusual inputs.</li>
+<li><b>Flow:</b> does the output carry correctly through the UI to the end of the journey?</li>
+</ul></div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+<h2>Skills</h2>
+<div class="levels">
+<div class="lvl"><h3>Daily strengths</h3><p class="k">What I do every sprint</p><ul><li>Functional, regression, smoke and exploratory testing</li><li>Test case design and execution</li><li>Bug reporting and JIRA life cycle</li><li>Testing AI-generated output</li></ul></div>
+<div class="lvl w"><h3>Working knowledge</h3><p class="k">Used on real projects</p><ul><li>API testing with Postman</li><li>TestRail test management</li><li>Cross-browser and cross-device checks</li><li>Agile and Scrum teams</li></ul></div>
+<div class="lvl g"><h3>Building up</h3><p class="k">Basic level, growing</p><ul><li>Test automation with Playwright</li><li>SQL and database testing</li></ul></div>
+</div>
+<div class="skills">
+<div class="card"><h3>Testing</h3><ul class="chips"><li>Functional</li><li>Regression</li><li>Smoke and sanity</li><li>Exploratory</li><li>End-to-end</li><li>UAT</li><li>System integration</li><li>UI/UX</li><li>Cross-browser</li><li>Cross-device</li><li>AI-integrated apps</li><li>Recommendation systems</li></ul></div>
+<div class="card"><h3>Process and tools</h3><ul class="chips"><li>JIRA</li><li>TestRail</li><li>Postman</li><li>API testing</li><li>SQL (basic)</li><li>Automation (basic)</li><li>Test plans</li><li>Test case design</li><li>Bug life cycle</li><li>Agile and Scrum</li><li>Requirement analysis</li></ul></div>
+</div>
+<p style="margin-top:22px"><strong style="font-family:var(--head)">Education:</strong> BS Software Engineering, COMSATS University Islamabad, Wah Campus (2020 to 2024).</p>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p class="contact">Hiring for a QA role? Write to me at <a href="mailto:ayesharizwantts123@gmail.com">ayesharizwantts123@gmail.com</a>.</p>
+<p class="contact"><a href="https://linkedin.com/in/ayesha-rizwan-362a0522b">LinkedIn profile</a> or <a href="tel:+923116416974">+92 311 6416974</a></p>
+</div></section>
+<footer><div class="wrap">© 2026 Ayesha Rizwan. Lahore, Pakistan.</div></footer>
+<script>
+(function(){var tabs=document.querySelectorAll('[role="tab"]');
+function show(t){tabs.forEach(function(b){var on=b===t;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});}
+tabs.forEach(function(b,i){b.addEventListener('click',function(){show(b);});
+b.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;if(n===null)return;var t=tabs[(n+tabs.length)%tabs.length];t.focus();show(t);});});})();
+</script>
+</body>
+</html>
